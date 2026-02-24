@@ -1,0 +1,62 @@
+# ─────────────────────────────────────────────────────────────────────
+# SharePoint Agent — .gitignore
+# ─────────────────────────────────────────────────────────────────────
+
+# ── Secrets & credentials (NEVER commit these) ──────────────────────
+.env
+.env.*
+!.env.example
+!.env.docker.example
+credentials.txt
+*.secret
+*.key
+*.pfx
+*.pem
+*.p12
+*.jks
+*.keystore
+**/appsettings*.json
+**/local.settings.json
+
+# ── Real screenshots (may contain secrets visible in portal UI) ─────
+# The repo ships annotated SVG diagrams instead of real PNGs.
+# If you take your own screenshots, review them for visible secrets
+# (client secrets, tenant IDs, subscription IDs, passwords, tokens)
+# before staging.
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.gif
+assets/*.bmp
+# Keep the SVG placeholders
+!assets/*.svg
+
+# ── IDE / Editor ────────────────────────────────────────────────────
+.vs/
+# Track .vscode/ for shared settings, but ignore user-specific files
+.vscode/*.log
+.vscode/.ropeproject/
+*.suo
+*.user
+*.sln.docstates
+.idea/
+
+# ── Virtual environment ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Python build artifacts ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/

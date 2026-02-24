@@ -1,0 +1,16 @@
+# Prevent secrets and dev artifacts from being copied into the Docker image
+.env
+.env.*
+!.env.example
+!.env.docker.example
+*.secret
+*.key
+*.pfx
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+.git/
+.gitignore
+.vscode/
+*.md

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#E53935" />
+    </marker>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="500" fill="#f5f5f5" stroke="#bbb" stroke-width="3" stroke-dasharray="12,6" rx="8"/>
+  <!-- Title bar -->
+  <rect x="0" y="0" width="800" height="48" fill="#0078D4" rx="8"/>
+  <rect x="0" y="24" width="800" height="24" fill="#0078D4"/>
+  <text x="400" y="32" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Enterprise Applications — Before Bot Registration</text>
+  <!-- Placeholder badge -->
+  <text x="790" y="490" text-anchor="end" fill="#bbb" font-size="11" font-style="italic">PLACEHOLDER — not a real screenshot</text>
+  <!-- Left nav -->
+  <rect x="30" y="70" width="180" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="40" y="95" fill="#0078D4" font-size="13" font-weight="600">Microsoft Entra ID</text>
+  <rect x="38" y="108" width="164" height="28" fill="#e8f0fe" rx="3"/>
+  <text x="48" y="127" fill="#0078D4" font-size="12">▸ Enterprise Apps</text>
+  <text x="48" y="155" fill="#555" font-size="12">▸ App registrations</text>
+  <text x="48" y="178" fill="#555" font-size="12">▸ Users</text>
+  <text x="48" y="201" fill="#555" font-size="12">▸ Groups</text>
+  <!-- Main content area -->
+  <rect x="230" y="70" width="540" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="250" y="100" fill="#333" font-size="16" font-weight="600">Enterprise applications | All applications</text>
+  <!-- Search bar -->
+  <rect x="250" y="115" width="400" height="30" fill="#f9f9f9" stroke="#ccc" rx="3"/>
+  <text x="265" y="135" fill="#999" font-size="12">Search by name or application ID...</text>
+  <!-- Table header -->
+  <rect x="250" y="160" width="500" height="30" fill="#f0f0f0" stroke="#ddd"/>
+  <text x="270" y="180" fill="#555" font-size="12" font-weight="600">Display Name</text>
+  <text x="460" y="180" fill="#555" font-size="12" font-weight="600">Application ID</text>
+  <text x="640" y="180" fill="#555" font-size="12" font-weight="600">Status</text>
+  <!-- Empty state -->
+  <rect x="250" y="190" width="500" height="180" fill="#fafafa" stroke="#eee"/>
+  <text x="500" y="270" text-anchor="middle" fill="#999" font-size="14">No applications found</text>
+  <text x="500" y="295" text-anchor="middle" fill="#bbb" font-size="12">Register an application to see it here</text>
+  <!-- Red arrow -->
+  <line x1="580" y1="380" x2="520" y2="300" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="520" y="385" width="230" height="36" fill="#FFF3E0" stroke="#E53935" rx="4"/>
+  <text x="535" y="400" fill="#E53935" font-size="12" font-weight="600">No bot identity</text>
+  <text x="535" y="416" fill="#E53935" font-size="12" font-weight="600">registered yet</text>
+</svg>

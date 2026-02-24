@@ -1,0 +1,10 @@
+# Explicit dependencies for Azure App Service deployment.
+# Oryx reads this file during zipdeploy and runs pip install.
+# Keep in sync with pyproject.toml [project.dependencies].
+azure-ai-agents>=1.2.0b6
+azure-ai-projects>=1.0.0
+azure-identity>=1.20.0
+python-dotenv>=1.0.0
+botbuilder-core>=4.14,<5
+botbuilder-integration-aiohttp>=4.14,<5
+aiohttp>=3.9,<4

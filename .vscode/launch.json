@@ -1,0 +1,65 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "v1: Bot Server (sp-serve)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sharepoint_agent.app",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/src"
+            },
+            "envFile": "${workspaceFolder}/.env",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "v2: Pipeline Server (sp-pipeline)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sharepoint_agent.pipeline_server",
+            "cwd": "${workspaceFolder}/v2",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/v2/src"
+            },
+            "envFile": "${workspaceFolder}/v2/.env",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "OpenWebUI: Pipeline Server",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sharepoint_openwebui.pipeline_server",
+            "cwd": "${workspaceFolder}/openwebui",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/openwebui/src"
+            },
+            "envFile": "${workspaceFolder}/openwebui/.env",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "v1: Test Agent (single query)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sharepoint_agent.test_agent",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/src"
+            },
+            "envFile": "${workspaceFolder}/.env",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "v2: Test Agent (single query)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "sharepoint_agent.test_agent",
+            "cwd": "${workspaceFolder}/v2",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/v2/src"
+            },
+            "envFile": "${workspaceFolder}/v2/.env",
+            "console": "integratedTerminal"
+        }
+    ]
+}

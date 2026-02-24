@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#E53935" />
+    </marker>
+  </defs>
+  <rect width="800" height="500" fill="#f5f5f5" stroke="#bbb" stroke-width="3" stroke-dasharray="12,6" rx="8"/>
+  <rect x="0" y="0" width="800" height="48" fill="#0078D4" rx="8"/>
+  <rect x="0" y="24" width="800" height="24" fill="#0078D4"/>
+  <text x="400" y="32" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Expose an API — Authorized Client Applications</text>
+  <text x="790" y="490" text-anchor="end" fill="#bbb" font-size="11" font-style="italic">PLACEHOLDER — not a real screenshot</text>
+  <!-- Left nav -->
+  <rect x="30" y="70" width="180" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="40" y="95" fill="#0078D4" font-size="13" font-weight="600">SharePoint-Copilot-Agent</text>
+  <text x="48" y="120" fill="#555" font-size="12">Overview</text>
+  <text x="48" y="143" fill="#555" font-size="12">Authentication</text>
+  <text x="48" y="166" fill="#555" font-size="12">Certificates &amp; secrets</text>
+  <text x="48" y="189" fill="#555" font-size="12">API permissions</text>
+  <rect x="38" y="196" width="164" height="26" fill="#e8f0fe" rx="3"/>
+  <text x="48" y="214" fill="#0078D4" font-size="12">Expose an API</text>
+  <!-- Main content -->
+  <rect x="230" y="70" width="540" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="250" y="100" fill="#333" font-size="16" font-weight="600">Expose an API</text>
+  <!-- App ID URI -->
+  <text x="260" y="130" fill="#555" font-size="12">Application ID URI:</text>
+  <text x="400" y="130" fill="#333" font-size="12" font-weight="500">api://a1b2c3d4-e5f6-7890-abcd-ef1234567890</text>
+  <!-- Authorized client applications section -->
+  <text x="260" y="170" fill="#333" font-size="14" font-weight="600">Authorized client applications</text>
+  <text x="260" y="190" fill="#777" font-size="11">Pre-authorize applications so users are not prompted for consent.</text>
+  <!-- Add button -->
+  <rect x="260" y="205" width="200" height="28" fill="#0078D4" rx="4"/>
+  <text x="275" y="224" fill="#fff" font-size="12">+ Add a client application</text>
+  <!-- Table header -->
+  <rect x="260" y="250" width="490" height="28" fill="#f0f0f0" stroke="#ddd"/>
+  <text x="280" y="269" fill="#555" font-size="11" font-weight="600">Client ID</text>
+  <text x="540" y="269" fill="#555" font-size="11" font-weight="600">Authorized scopes</text>
+  <!-- Client row 1 -->
+  <rect x="260" y="278" width="490" height="36" fill="#fff" stroke="#eee"/>
+  <text x="280" y="301" fill="#333" font-size="12">1fec8e78-bce4-4aaf-ab1b-5451cc387264</text>
+  <text x="540" y="301" fill="#555" font-size="11">access_as_user</text>
+  <!-- Client row 2 -->
+  <rect x="260" y="314" width="490" height="36" fill="#fafafa" stroke="#eee"/>
+  <text x="280" y="337" fill="#333" font-size="12">5e3ce6c0-2b1f-4285-8d4b-75ee78787346</text>
+  <text x="540" y="337" fill="#555" font-size="11">access_as_user</text>
+  <!-- Arrow 1: First entry -->
+  <line x1="640" y1="400" x2="530" y2="304" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="545" y="396" width="220" height="20" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="555" y="410" fill="#E53935" font-size="10" font-weight="600">Teams Desktop/Mobile: 1fec8e78-...</text>
+  <!-- Arrow 2: Second entry -->
+  <line x1="640" y1="435" x2="530" y2="340" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="570" y="432" width="195" height="20" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="580" y="446" fill="#E53935" font-size="10" font-weight="600">Teams Web: 5e3ce6c0-...</text>
+</svg>

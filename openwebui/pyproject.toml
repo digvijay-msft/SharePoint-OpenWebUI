@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sharepoint-openwebui"
+version = "1.0.0"
+description = "OpenWebUI integration for SharePoint Agent — per-user document search via direct token pass-through."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "SharePoint Agent Team" },
+]
+
+dependencies = [
+    # Azure AI Foundry SDK (same as v1 agent)
+    "azure-ai-agents>=1.2.0b6",
+    "azure-ai-projects>=1.0.0",
+    "azure-identity>=1.20.0",
+    # Pipeline server
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.29.0",
+    "pydantic>=2.0",
+    # Config
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "mypy",
+    "pytest",
+    "httpx",      # for testing FastAPI
+]
+
+[project.scripts]
+sp-pipeline = "sharepoint_openwebui.pipeline_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sharepoint_openwebui"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

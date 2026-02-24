@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#E53935" />
+    </marker>
+  </defs>
+  <rect width="800" height="500" fill="#f5f5f5" stroke="#bbb" stroke-width="3" stroke-dasharray="12,6" rx="8"/>
+  <rect x="0" y="0" width="800" height="48" fill="#0078D4" rx="8"/>
+  <rect x="0" y="24" width="800" height="24" fill="#0078D4"/>
+  <text x="400" y="32" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Azure Bot — Configuration Blade</text>
+  <text x="790" y="490" text-anchor="end" fill="#bbb" font-size="11" font-style="italic">PLACEHOLDER — not a real screenshot</text>
+  <!-- Left nav -->
+  <rect x="30" y="70" width="180" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="40" y="95" fill="#0078D4" font-size="13" font-weight="600">sharepoint-copilot-bot</text>
+  <text x="48" y="120" fill="#555" font-size="12">Overview</text>
+  <rect x="38" y="128" width="164" height="26" fill="#e8f0fe" rx="3"/>
+  <text x="48" y="146" fill="#0078D4" font-size="12">Configuration</text>
+  <text x="48" y="172" fill="#555" font-size="12">Channels</text>
+  <text x="48" y="195" fill="#555" font-size="12">OAuth connection</text>
+  <text x="48" y="218" fill="#555" font-size="12">Test in Web Chat</text>
+  <!-- Main content -->
+  <rect x="230" y="70" width="540" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="250" y="100" fill="#333" font-size="16" font-weight="600">Configuration</text>
+  <!-- Messaging endpoint -->
+  <text x="260" y="145" fill="#333" font-size="13" font-weight="600">Messaging endpoint *</text>
+  <rect x="260" y="155" width="480" height="32" fill="#fff" stroke="#0078D4" stroke-width="2" rx="3"/>
+  <text x="275" y="176" fill="#333" font-size="12">https://your-app.azurewebsites.net/api/messages</text>
+  <!-- Microsoft App ID -->
+  <text x="260" y="220" fill="#333" font-size="13" font-weight="600">Microsoft App ID</text>
+  <rect x="260" y="230" width="480" height="32" fill="#f9f9f9" stroke="#ddd" rx="3"/>
+  <text x="275" y="251" fill="#555" font-size="12">a1b2c3d4-e5f6-7890-abcd-ef1234567890</text>
+  <!-- App Tenant ID -->
+  <text x="260" y="295" fill="#333" font-size="13" font-weight="600">App Tenant ID</text>
+  <rect x="260" y="305" width="480" height="32" fill="#f9f9f9" stroke="#ddd" rx="3"/>
+  <text x="275" y="326" fill="#555" font-size="12">f9e8d7c6-b5a4-3210-fedc-ba0987654321</text>
+  <!-- App Type -->
+  <text x="260" y="370" fill="#333" font-size="13" font-weight="600">App Type</text>
+  <rect x="260" y="380" width="220" height="30" fill="#f9f9f9" stroke="#ddd" rx="3"/>
+  <text x="275" y="400" fill="#555" font-size="12">Single Tenant</text>
+  <!-- Save button -->
+  <rect x="260" y="425" width="80" height="30" fill="#0078D4" rx="4"/>
+  <text x="300" y="445" text-anchor="middle" fill="#fff" font-size="12" font-weight="600">Save</text>
+  <!-- Arrow 1: Messaging endpoint -->
+  <line x1="710" y1="120" x2="660" y2="155" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="500" y="100" width="270" height="22" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="510" y="116" fill="#E53935" font-size="10" font-weight="600">https://your-app.azurewebsites.net/api/messages</text>
+  <!-- Arrow 2: App ID -->
+  <line x1="710" y1="260" x2="660" y2="248" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="640" y="260" width="120" height="20" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="650" y="274" fill="#E53935" font-size="10" font-weight="600">Microsoft App ID</text>
+</svg>

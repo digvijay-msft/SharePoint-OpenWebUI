@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.19/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.19",
+  "version": "2.0.0",
+  "id": "{{MICROSOFT_APP_ID}}",
+  "developer": {
+    "name": "Your Organization",
+    "websiteUrl": "https://github.com/digvijay-msft/SharePoint-OpenWebUI",
+    "privacyUrl": "https://github.com/digvijay-msft/SharePoint-OpenWebUI/blob/main/README.md",
+    "termsOfUseUrl": "https://github.com/digvijay-msft/SharePoint-OpenWebUI/blob/main/README.md"
+  },
+  "name": {
+    "short": "SharePoint Agent",
+    "full": "SharePoint Agent — SharePoint AI Assistant"
+  },
+  "description": {
+    "short": "Ask questions about SharePoint documents using AI.",
+    "full": "SharePoint Agent lets Frontline Workers ask natural-language questions and get answers grounded in your organisation's SharePoint documents — without requiring a Microsoft 365 Copilot licence. Powered by Azure AI Foundry and GPT-4.1 with SharePoint Grounding. Works as a standalone Teams bot AND as a declarative agent in Microsoft 365 Copilot Chat."
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "{{MICROSOFT_APP_ID}}",
+      "scopes": [
+        "personal",
+        "team",
+        "groupChat"
+      ],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": ["personal"],
+          "commands": [
+            {
+              "title": "ask",
+              "description": "Ask a question about SharePoint documents"
+            },
+            {
+              "title": "help",
+              "description": "Show available commands and usage tips"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "token.botframework.com",
+    "*.azurewebsites.net",
+    "*.services.ai.azure.com"
+  ],
+  "webApplicationInfo": {
+    "id": "{{MICROSOFT_APP_ID}}",
+    "resource": "api://{{MICROSOFT_APP_ID}}"
+  }
+}

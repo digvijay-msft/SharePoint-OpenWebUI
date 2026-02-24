@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#E53935" />
+    </marker>
+  </defs>
+  <rect width="800" height="500" fill="#f5f5f5" stroke="#bbb" stroke-width="3" stroke-dasharray="12,6" rx="8"/>
+  <rect x="0" y="0" width="800" height="48" fill="#0078D4" rx="8"/>
+  <rect x="0" y="24" width="800" height="24" fill="#0078D4"/>
+  <text x="400" y="32" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">Bot Channels — Teams Enabled</text>
+  <text x="790" y="490" text-anchor="end" fill="#bbb" font-size="11" font-style="italic">PLACEHOLDER — not a real screenshot</text>
+  <!-- Left nav -->
+  <rect x="30" y="70" width="180" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="40" y="95" fill="#0078D4" font-size="13" font-weight="600">sharepoint-copilot-bot</text>
+  <text x="48" y="120" fill="#555" font-size="12">Overview</text>
+  <text x="48" y="143" fill="#555" font-size="12">Configuration</text>
+  <rect x="38" y="150" width="164" height="26" fill="#e8f0fe" rx="3"/>
+  <text x="48" y="168" fill="#0078D4" font-size="12">Channels</text>
+  <text x="48" y="195" fill="#555" font-size="12">OAuth connection</text>
+  <!-- Main content -->
+  <rect x="230" y="70" width="540" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="250" y="100" fill="#333" font-size="16" font-weight="600">Channels</text>
+  <text x="250" y="122" fill="#777" font-size="12">Connect your bot to channels to communicate with your users.</text>
+  <!-- Available channels header -->
+  <text x="260" y="160" fill="#333" font-size="14" font-weight="600">Connected channels</text>
+  <!-- Table header -->
+  <rect x="260" y="175" width="490" height="28" fill="#f0f0f0" stroke="#ddd"/>
+  <text x="310" y="194" fill="#555" font-size="11" font-weight="600">Channel</text>
+  <text x="500" y="194" fill="#555" font-size="11" font-weight="600">Status</text>
+  <text x="620" y="194" fill="#555" font-size="11" font-weight="600">Last updated</text>
+  <!-- Teams channel row -->
+  <rect x="260" y="203" width="490" height="40" fill="#fff" stroke="#eee"/>
+  <!-- Teams icon placeholder -->
+  <rect x="275" y="212" width="22" height="22" fill="#6264A7" rx="4"/>
+  <text x="280" y="228" fill="#fff" font-size="10" font-weight="bold">T</text>
+  <text x="310" y="228" fill="#333" font-size="13" font-weight="500">Microsoft Teams</text>
+  <text x="500" y="228" fill="#2E7D32" font-size="12" font-weight="600">Running</text>
+  <text x="620" y="228" fill="#555" font-size="12">Today</text>
+  <!-- Web Chat row -->
+  <rect x="260" y="243" width="490" height="40" fill="#fafafa" stroke="#eee"/>
+  <rect x="275" y="252" width="22" height="22" fill="#0078D4" rx="4"/>
+  <text x="279" y="268" fill="#fff" font-size="10" font-weight="bold">W</text>
+  <text x="310" y="268" fill="#333" font-size="13" font-weight="500">Web Chat</text>
+  <text x="500" y="268" fill="#2E7D32" font-size="12" font-weight="600">Running</text>
+  <text x="620" y="268" fill="#555" font-size="12">Today</text>
+  <!-- Available channels -->
+  <text x="260" y="320" fill="#333" font-size="14" font-weight="600">Available channels</text>
+  <rect x="260" y="335" width="80" height="70" fill="#fafafa" stroke="#ddd" rx="6"/>
+  <text x="300" y="370" text-anchor="middle" fill="#555" font-size="10">Slack</text>
+  <rect x="360" y="335" width="80" height="70" fill="#fafafa" stroke="#ddd" rx="6"/>
+  <text x="400" y="370" text-anchor="middle" fill="#555" font-size="10">Email</text>
+  <rect x="460" y="335" width="80" height="70" fill="#fafafa" stroke="#ddd" rx="6"/>
+  <text x="500" y="370" text-anchor="middle" fill="#555" font-size="10">Twilio</text>
+  <!-- Arrow: Teams channel -->
+  <line x1="580" y1="430" x2="520" y2="235" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="470" y="432" width="240" height="22" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="480" y="448" fill="#E53935" font-size="11" font-weight="600">✓ Teams channel connected</text>
+</svg>

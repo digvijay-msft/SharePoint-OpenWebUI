@@ -1,0 +1,74 @@
+# ─────────────────────────────────────────────────────────────────────
+# SharePoint Agent OpenWebUI — Docker Compose for local testing
+# ─────────────────────────────────────────────────────────────────────
+#
+# Usage:
+#   1. Run .\setup-entra-app.ps1   (creates .env.docker automatically)
+#      — OR copy .env.docker.example → .env.docker and fill in values
+#   2. docker compose --env-file .env.docker up --build
+#   3. Open http://localhost:3000 → Sign in with Entra ID
+#   4. Select "SharePoint Agent" model → ask a question
+#
+# NOTE: --env-file .env.docker is required so Compose can resolve
+#       ${OPENWEBUI_CLIENT_ID} etc. at parse time (env_file only
+#       injects vars into the container, not into the compose template).
+# ─────────────────────────────────────────────────────────────────────
+
+services:
+  # ── OpenWebUI ───────────────────────────────────────────────────────
+  openwebui:
+    image: ghcr.io/open-webui/open-webui:main
+    ports:
+      - "3000:8080"
+    volumes:
+      - openwebui-data:/app/backend/data
+    environment:
+      # ── General ─────────────────────────────────────────────────────
+      WEBUI_NAME: "SharePoint Agent Chat"
+      ENABLE_SIGNUP: "false"           # Only Entra-authenticated users
+      ENABLE_OAUTH_SIGNUP: "true"       # Auto-create accounts on first OIDC login
+      ENABLE_LOGIN_FORM: "true"        # Keep local login for admin bootstrap
+      DEFAULT_USER_ROLE: "user"
+      BYPASS_MODEL_ACCESS_CONTROL: "true"  # All authenticated users see all models
+
+      # ── Entra ID OIDC ──────────────────────────────────────────────
+      OAUTH_PROVIDER_NAME: "microsoft"
+      OAUTH_CLIENT_ID: "${OPENWEBUI_CLIENT_ID}"
+      OAUTH_CLIENT_SECRET: "${OPENWEBUI_CLIENT_SECRET}"
+      OPENID_PROVIDER_URL: "https://login.microsoftonline.com/${MICROSOFT_APP_TENANT_ID}/v2.0/.well-known/openid-configuration"
+      OAUTH_SCOPES: "openid email profile offline_access https://ai.azure.com/user_impersonation"
+
+      # ── Pipeline connection (agent) ────────────────────────────────
+      # Connect to the pipeline server running in the same compose stack
+      OPENAI_API_BASE_URLS: "http://pipeline:9099/v1"
+      OPENAI_API_KEYS: "${PIPELINE_API_KEY}"
+
+      # ── OAuth role management ────────────────────────────────────
+      # Assign admin role based on Entra ID roles claim (no DB hacks)
+      ENABLE_OAUTH_ROLE_MANAGEMENT: "true"
+      OAUTH_ROLES_CLAIM: "roles"        # Entra ID sends roles in this claim
+      OAUTH_ADMIN_ROLES: "admin"         # Entra role value → OpenWebUI admin
+
+      # ── Forward user identity headers to backends ──────────────────
+      ENABLE_FORWARD_USER_INFO_HEADERS: "true"
+
+    depends_on:
+      - pipeline
+    restart: unless-stopped
+
+  # ── Agent Pipeline Server ───────────────────────────────────────────
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "9099:9099"
+    env_file:
+      - .env.docker
+    environment:
+      # Ensure we listen on all interfaces inside the container
+      PIPELINE_PORT: "9099"
+    restart: unless-stopped
+
+volumes:
+  openwebui-data:

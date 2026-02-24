@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#E53935" />
+    </marker>
+  </defs>
+  <rect width="800" height="500" fill="#f5f5f5" stroke="#bbb" stroke-width="3" stroke-dasharray="12,6" rx="8"/>
+  <rect x="0" y="0" width="800" height="48" fill="#0078D4" rx="8"/>
+  <rect x="0" y="24" width="800" height="24" fill="#0078D4"/>
+  <text x="400" y="32" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">AI Foundry — SharePoint Connection</text>
+  <text x="790" y="490" text-anchor="end" fill="#bbb" font-size="11" font-style="italic">PLACEHOLDER — not a real screenshot</text>
+  <!-- Left nav -->
+  <rect x="30" y="70" width="160" height="390" fill="#1a1a2e" rx="4"/>
+  <text x="45" y="95" fill="#fff" font-size="13" font-weight="600">AI Foundry</text>
+  <text x="50" y="120" fill="#aaa" font-size="12">Home</text>
+  <text x="50" y="143" fill="#aaa" font-size="12">Projects</text>
+  <text x="50" y="166" fill="#aaa" font-size="12">Agents</text>
+  <text x="50" y="189" fill="#aaa" font-size="12">Models</text>
+  <rect x="40" y="197" width="140" height="24" fill="#0078D4" rx="3"/>
+  <text x="50" y="214" fill="#fff" font-size="12">Connections</text>
+  <!-- Main content -->
+  <rect x="210" y="70" width="560" height="400" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="235" y="100" fill="#333" font-size="16" font-weight="600">Connections</text>
+  <text x="235" y="122" fill="#777" font-size="12">Manage data connections for your AI agents.</text>
+  <!-- Add button -->
+  <rect x="240" y="135" width="160" height="28" fill="#0078D4" rx="4"/>
+  <text x="260" y="154" fill="#fff" font-size="12">+ New connection</text>
+  <!-- Table header -->
+  <rect x="240" y="180" width="510" height="28" fill="#f0f0f0" stroke="#ddd"/>
+  <text x="260" y="199" fill="#555" font-size="11" font-weight="600">Name</text>
+  <text x="430" y="199" fill="#555" font-size="11" font-weight="600">Type</text>
+  <text x="590" y="199" fill="#555" font-size="11" font-weight="600">Status</text>
+  <!-- Connection row -->
+  <rect x="240" y="208" width="510" height="40" fill="#fff" stroke="#eee"/>
+  <!-- SharePoint icon -->
+  <rect x="255" y="217" width="22" height="22" fill="#038387" rx="4"/>
+  <text x="260" y="233" fill="#fff" font-size="10" font-weight="bold">SP</text>
+  <text x="290" y="233" fill="#333" font-size="13" font-weight="500">SharePointOBO</text>
+  <text x="430" y="233" fill="#555" font-size="12">SharePoint (OAuth)</text>
+  <rect x="585" y="220" width="80" height="20" fill="#E8F5E9" rx="10"/>
+  <text x="600" y="234" fill="#2E7D32" font-size="11" font-weight="600">Connected</text>
+  <!-- Connection details -->
+  <rect x="240" y="270" width="510" height="140" fill="#fafafa" stroke="#eee" rx="4"/>
+  <text x="260" y="295" fill="#333" font-size="13" font-weight="600">Connection details: SharePointOBO</text>
+  <text x="270" y="320" fill="#555" font-size="12">Type: SharePoint (OAuth)</text>
+  <text x="270" y="342" fill="#555" font-size="12">Authentication: On-behalf-of (OBO) flow</text>
+  <text x="270" y="364" fill="#555" font-size="12">Target: https://contoso.sharepoint.com/sites/KnowledgeBase</text>
+  <text x="270" y="386" fill="#555" font-size="12">Status: Active</text>
+  <!-- Arrow 1: Connection name -->
+  <line x1="450" y1="430" x2="370" y2="240" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="365" y="432" width="160" height="20" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="375" y="446" fill="#E53935" font-size="10" font-weight="600">Connection: SharePointOBO</text>
+  <!-- Arrow 2: Type -->
+  <line x1="620" y1="430" x2="530" y2="240" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="550" y="432" width="170" height="20" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="560" y="446" fill="#E53935" font-size="10" font-weight="600">Type: SharePoint (OAuth)</text>
+</svg>

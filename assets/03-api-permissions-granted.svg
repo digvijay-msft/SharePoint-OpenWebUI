@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#E53935" />
+    </marker>
+  </defs>
+  <rect width="800" height="500" fill="#f5f5f5" stroke="#bbb" stroke-width="3" stroke-dasharray="12,6" rx="8"/>
+  <rect x="0" y="0" width="800" height="48" fill="#0078D4" rx="8"/>
+  <rect x="0" y="24" width="800" height="24" fill="#0078D4"/>
+  <text x="400" y="32" text-anchor="middle" fill="#fff" font-size="18" font-weight="600">API Permissions — Delegated Permissions Granted</text>
+  <text x="790" y="490" text-anchor="end" fill="#bbb" font-size="11" font-style="italic">PLACEHOLDER — not a real screenshot</text>
+  <!-- Left nav -->
+  <rect x="30" y="70" width="180" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="40" y="95" fill="#0078D4" font-size="13" font-weight="600">SharePoint-Copilot-Agent</text>
+  <text x="48" y="120" fill="#555" font-size="12">Overview</text>
+  <text x="48" y="143" fill="#555" font-size="12">Authentication</text>
+  <text x="48" y="166" fill="#555" font-size="12">Certificates &amp; secrets</text>
+  <rect x="38" y="173" width="164" height="26" fill="#e8f0fe" rx="3"/>
+  <text x="48" y="191" fill="#0078D4" font-size="12">API permissions</text>
+  <text x="48" y="218" fill="#555" font-size="12">Expose an API</text>
+  <!-- Main content -->
+  <rect x="230" y="70" width="540" height="390" fill="#fff" stroke="#ddd" rx="4"/>
+  <text x="250" y="100" fill="#333" font-size="16" font-weight="600">API permissions</text>
+  <!-- Consent button -->
+  <rect x="250" y="110" width="220" height="28" fill="#0078D4" rx="4"/>
+  <text x="265" y="129" fill="#fff" font-size="12">✓ Grant admin consent for Contoso</text>
+  <!-- Table header -->
+  <rect x="250" y="155" width="500" height="28" fill="#f0f0f0" stroke="#ddd"/>
+  <text x="270" y="174" fill="#555" font-size="11" font-weight="600">API / Permission</text>
+  <text x="460" y="174" fill="#555" font-size="11" font-weight="600">Type</text>
+  <text x="560" y="174" fill="#555" font-size="11" font-weight="600">Status</text>
+  <!-- Permission rows -->
+  <rect x="250" y="183" width="500" height="30" fill="#fff" stroke="#eee"/>
+  <text x="270" y="203" fill="#333" font-size="11">Microsoft Graph — User.Read</text>
+  <text x="460" y="203" fill="#555" font-size="11">Delegated</text>
+  <text x="560" y="203" fill="#2E7D32" font-size="11" font-weight="600">✓ Granted</text>
+  <rect x="250" y="213" width="500" height="30" fill="#fafafa" stroke="#eee"/>
+  <text x="270" y="233" fill="#333" font-size="11">Microsoft Graph — Files.Read.All</text>
+  <text x="460" y="233" fill="#555" font-size="11">Delegated</text>
+  <text x="560" y="233" fill="#2E7D32" font-size="11" font-weight="600">✓ Granted</text>
+  <rect x="250" y="243" width="500" height="30" fill="#fff" stroke="#eee"/>
+  <text x="270" y="263" fill="#333" font-size="11">Microsoft Graph — Sites.Read.All</text>
+  <text x="460" y="263" fill="#555" font-size="11">Delegated</text>
+  <text x="560" y="263" fill="#2E7D32" font-size="11" font-weight="600">✓ Granted</text>
+  <rect x="250" y="273" width="500" height="30" fill="#fafafa" stroke="#eee"/>
+  <text x="270" y="293" fill="#333" font-size="11">Microsoft Graph — openid</text>
+  <text x="460" y="293" fill="#555" font-size="11">Delegated</text>
+  <text x="560" y="293" fill="#2E7D32" font-size="11" font-weight="600">✓ Granted</text>
+  <rect x="250" y="303" width="500" height="30" fill="#fff" stroke="#eee"/>
+  <text x="270" y="323" fill="#333" font-size="11">Microsoft Graph — profile</text>
+  <text x="460" y="323" fill="#555" font-size="11">Delegated</text>
+  <text x="560" y="323" fill="#2E7D32" font-size="11" font-weight="600">✓ Granted</text>
+  <rect x="250" y="333" width="500" height="30" fill="#fafafa" stroke="#eee"/>
+  <text x="270" y="353" fill="#333" font-size="11">Microsoft Graph — offline_access</text>
+  <text x="460" y="353" fill="#555" font-size="11">Delegated</text>
+  <text x="560" y="353" fill="#2E7D32" font-size="11" font-weight="600">✓ Granted</text>
+  <!-- Arrow to Status column -->
+  <line x1="720" y1="420" x2="620" y2="263" stroke="#E53935" stroke-width="2.5" marker-end="url(#arrowhead)"/>
+  <rect x="640" y="420" width="120" height="22" fill="#FFF3E0" stroke="#E53935" rx="3"/>
+  <text x="650" y="436" fill="#E53935" font-size="11" font-weight="600">✓ Admin consent</text>
+</svg>
